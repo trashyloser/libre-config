@@ -10,8 +10,8 @@ endpoints:
       models:
         default:
           - "gpt-5.5"
-        fetch: true
+        fetch: false
 
       titleConvo: true
       titleModel: "gpt-5.5"
-      modelDisplayLabel: "PackyAPI"
+      modelDisplayLabel: "GPT-5.5"
