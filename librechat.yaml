@@ -9,9 +9,9 @@ endpoints:
 
       models:
         default:
-          - "MODEL_ID_HERE"
+          - "gpt-5.5"
         fetch: true
 
       titleConvo: true
-      titleModel: "MODEL_ID_HERE"
+      titleModel: "gpt-5.5"
       modelDisplayLabel: "PackyAPI"
